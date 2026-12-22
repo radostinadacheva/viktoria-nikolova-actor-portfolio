@@ -36,24 +36,9 @@
         </div>
       </div>
       <div class="hero-portrait" aria-label="Portrait of Viktoria Nikolova">
-        <img id="viktoria-portrait" alt="Viktoria Nikolova, actress" fetchpriority="high">
+        <img id="viktoria-portrait" src="assets/images/AIRetouch_20261222_213513233%201.png" alt="Viktoria Nikolova, actress" fetchpriority="high">
       </div>
     </section>
   </main>
-  <script>
-    fetch('assets/images/viktoria-portrait.webp.b64')
-      .then(response => {
-        if (!response.ok) throw new Error('Portrait asset could not be loaded');
-        return response.text();
-      })
-      .then(encoded => {
-        const binary = atob(encoded.trim());
-        const bytes = new Uint8Array(binary.length);
-        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-        const image = new Blob([bytes], { type: 'image/webp' });
-        document.getElementById('viktoria-portrait').src = URL.createObjectURL(image);
-      })
-      .catch(error => console.error(error));
-  </script>
 </body>
 </html>
