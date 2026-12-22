@@ -250,22 +250,24 @@ h1 {
 }
 .about-title span { position: absolute; top: 0; display: block; }
 .hello-he { left: 13.5%; }
-.hello-llo { right: 9.5%; }
+.hello-llo { right: 3.5%; }
 .about-cutout {
   position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%);
-  height: 128%; width: auto; max-width: none; object-fit: contain; object-position: center bottom;
+  height: 100%; width: auto; max-width: none; object-fit: contain; object-position: center bottom;
   pointer-events: none;
 }
 .about-copy {
-  position: relative; z-index: 3; align-self: center; max-width: 360px; margin-top: 85px;
+  position: absolute; z-index: 3; top: 43%; max-width: 360px; margin: 0;
   color: rgba(255,252,245,.88); font-size: clamp(17px,1.55vw,24px);
   line-height: 1.42; letter-spacing: -.018em;
 }
 .about-copy p { margin: 0; }
-.about-copy-left { justify-self: start; margin-left: 4.8vw; margin-right: 24px; }
+.about-copy-left { left: 4.8vw; right: auto; }
 .about-copy-right {
-  justify-self: end; margin-right: 5vw; margin-left: 24px;
-  display: flex; flex-direction: column; align-items: flex-end; gap: 190px;
+  right: 5vw; left: auto; display: block;
+}
+.about-copy-right .about-read-more {
+  position: absolute; top: calc(100% + 150px); right: 0;
 }
 .about-read-more {
   min-width: 225px; min-height: 58px; padding: 0 30px; display: inline-flex;
@@ -279,11 +281,11 @@ h1 {
   .about-title { top: 8%; font-size: clamp(100px,18vw,180px); }
   .hello-he { left: 8%; }
   .hello-llo { right: 5%; }
-  .about-cutout { height: 118%; }
-  .about-cutout { width: 82%; height: 82%; }
-  .about-copy { max-width: 290px; font-size: 17px; }
-  .about-copy-left { margin-left: 4vw; }
-  .about-copy-right { margin-right: 4vw; gap: 150px; }
+  .about-cutout { height: 100%; width: auto; max-width: none; }
+  .about-copy { max-width: 290px; font-size: 17px; top: 43%; }
+  .about-copy-left { left: 4vw; }
+  .about-copy-right { right: 4vw; }
+  .about-copy-right .about-read-more { top: calc(100% + 130px); }
   .about-read-more { min-width: 170px; min-height: 50px; font-size: 15px; }
 }
 @media (max-width: 620px) {
@@ -296,10 +298,10 @@ h1 {
   .about-title { top: 30px; font-size: clamp(76px,19vw,120px); }
   .hello-he { left: 5%; }
   .hello-llo { right: 5%; }
-  .about-cutout { height: 76%; width: auto; max-width: 120%; }
-  .about-cutout { height: 62%; width: 100%; bottom: 0; object-position: center bottom; }
-  .about-copy { max-width: 100%; margin: 0; font-size: 16px; line-height: 1.42; }
+  .about-cutout { height: 62%; width: auto; max-width: 120%; bottom: 0; object-position: center bottom; }
+  .about-copy { position: relative; top: auto; left: auto; right: auto; max-width: 100%; margin: 0; font-size: 16px; line-height: 1.42; }
   .about-copy-left { align-self: flex-start; margin-top: 160px; max-width: 44%; }
-  .about-copy-right { align-self: flex-end; max-width: 44%; margin-top: 28px; gap: 0; }
-  .about-read-more { min-width: 132px; min-height: 42px; margin-top: 30px; padding: 0 18px; font-size: 13px; }
+  .about-copy-right { align-self: flex-end; max-width: 44%; margin-top: 28px; }
+  .about-copy-right .about-read-more { position: static; margin-top: 30px; }
+  .about-read-more { min-width: 132px; min-height: 42px; padding: 0 18px; font-size: 13px; }
 }
