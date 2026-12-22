@@ -1,0 +1,64 @@
+:root {
+  --wine: #561c24;
+  --red: #6d2932;
+  --taupe: #c7b7a3;
+  --cream: #e8d8c4;
+  --paper: #f8f5ef;
+  --ink: #211b19;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f1ece5; color: var(--ink); font-family: 'DM Sans', sans-serif; }
+.frame { max-width: 1600px; margin: 18px auto; padding: 12px; background: var(--wine); border-radius: 34px; box-shadow: 0 24px 70px #32121722; }
+.site { overflow: hidden; border-radius: 25px; background: var(--paper); }
+.header { height: 82px; padding: 0 5.5%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #561c2420; }
+.wordmark { font: 500 22px 'Playfair Display', serif; letter-spacing: .03em; color: var(--wine); text-decoration: none; }
+.wordmark span { font-style: italic; color: var(--red); }
+.nav { display: flex; gap: 38px; }
+.nav a { font-size: 11px; letter-spacing: .17em; text-decoration: none; color: var(--ink); text-transform: uppercase; }
+.hero { min-height: 690px; display: grid; grid-template-columns: 1.04fr .96fr; position: relative; background: var(--paper); }
+.copy { padding: 90px 6% 80px 12%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; position: relative; z-index: 2; }
+.eyebrow { font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--red); margin: 0 0 30px; }
+.name { font: 500 clamp(62px, 7vw, 112px)/.94 'Playfair Display', serif; letter-spacing: -.045em; color: var(--wine); margin: 0 0 25px; }
+.name span { display: block; color: var(--ink); font-style: italic; margin-left: 9%; }
+.intro { font-size: 14px; line-height: 1.8; max-width: 390px; color: #625650; margin: 0 0 32px; }
+.cta { display: inline-flex; align-items: center; gap: 24px; padding: 15px 22px; background: var(--wine); color: var(--paper); font-size: 11px; letter-spacing: .15em; text-transform: uppercase; text-decoration: none; transition: background .25s, transform .25s; }
+.cta:hover { background: var(--red); transform: translateY(-2px); }
+.cta b { font-size: 18px; font-weight: 400; }
+.portrait { position: relative; min-height: 690px; background: var(--taupe); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.portrait:before { content: 'VIKTORIA NIKOLOVA'; position: absolute; right: 5%; top: 7%; writing-mode: vertical-rl; letter-spacing: .28em; font-size: 10px; color: #561c2480; }
+.portrait img { position: relative; z-index: 1; display: block; width: min(100%, 650px); height: 100%; max-height: 760px; object-fit: contain; object-position: center bottom; }
+.location { position: absolute; left: 12%; bottom: 34px; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #7a625b; }
+.location span { padding: 0 8px; }
+.disciplines { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--wine); color: var(--cream); padding: 36px 5%; }
+.discipline { padding: 10px 24px; display: flex; align-items: center; gap: 18px; border-right: 1px solid #e8d8c455; }
+.discipline:last-child { border: 0; }
+.num { font: 500 28px 'Playfair Display', serif; color: var(--cream); }
+.discipline strong { display: block; font-size: 11px; letter-spacing: .13em; font-weight: 500; text-transform: uppercase; }
+.discipline small { display: block; font-size: 11px; color: #d4bdb0; margin-top: 7px; letter-spacing: .04em; }
+.footer { display: flex; justify-content: space-between; padding: 26px 5.5%; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.footer a { color: var(--wine); text-decoration: none; }
+@media (max-width: 800px) {
+  .frame { margin: 0; padding: 7px; border-radius: 22px; }
+  .site { border-radius: 17px; }
+  .header { height: 70px; padding: 0 6%; }
+  .nav { gap: 15px; }
+  .nav a { font-size: 9px; letter-spacing: .1em; }
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .copy { padding: 62px 8% 35px; }
+  .name { font-size: clamp(58px, 15vw, 90px); }
+  .portrait { min-height: 520px; max-height: 620px; }
+  .portrait img { max-height: 620px; width: 100%; }
+  .location { left: 8%; bottom: 18px; }
+  .disciplines { grid-template-columns: 1fr 1fr; padding: 20px 4%; }
+  .discipline { padding: 16px 10px; border-right: 0; border-bottom: 1px solid #e8d8c455; }
+  .discipline:nth-child(odd) { border-right: 1px solid #e8d8c455; }
+  .discipline:nth-last-child(-n+2) { border-bottom: 0; }
+}
+@media (max-width: 420px) {
+  .nav { gap: 10px; }
+  .nav a { font-size: 8px; }
+  .portrait { min-height: 450px; }
+  .discipline { gap: 10px; }
+  .num { font-size: 23px; }
+}
