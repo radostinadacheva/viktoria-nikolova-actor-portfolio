@@ -268,7 +268,7 @@ h1 {
 .about-copy p { margin: 0; }
 .about-copy-left { left: 4.8vw; right: auto; }
 .about-copy-right {
-  right: 5vw; left: auto; display: block;
+  left: 1110px; right: auto; width: 332px; max-width: 332px; display: block;
 }
 .about-copy-right .about-read-more {
   position: absolute; top: calc(100% + 150px); right: 0;
@@ -279,7 +279,7 @@ h1 {
   border-radius: 999px; color: #fff; text-decoration: none; font-size: 17px;
   transition: color .25s ease, background .25s ease, transform .25s ease;
 }
-.about-read-more:hover { color: var(--wine); background: rgba(235,229,219,.4); transform: translateY(-2px); }
+.about-read-more:hover { color: #EBE5DB; background: rgba(235,229,219,.4); transform: translateY(-2px); }
 @media (max-width: 900px) {
   .about-preview { height: 760px; min-height: 760px; max-height: none; }
   .about-title { top: 8%; font-size: clamp(100px,18vw,190px); }
