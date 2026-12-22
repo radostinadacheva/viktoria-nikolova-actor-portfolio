@@ -249,8 +249,8 @@ h1 {
   letter-spacing: -.065em; line-height: .9; white-space: nowrap; pointer-events: none;
 }
 .about-title span { position: absolute; top: 0; display: block; }
-.hello-he { left: 13.5%; }
-.hello-llo { right: 3.5%; }
+.hello-he { left: 10.5%; }
+.hello-llo { right: -2%; }
 .about-cutout {
   position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%);
   height: 100%; width: auto; max-width: none; object-fit: contain; object-position: center bottom;
@@ -279,8 +279,8 @@ h1 {
 @media (max-width: 900px) {
   .about-preview { height: 760px; min-height: 760px; max-height: none; }
   .about-title { top: 8%; font-size: clamp(100px,18vw,180px); }
-  .hello-he { left: 8%; }
-  .hello-llo { right: 5%; }
+  .hello-he { left: 6%; }
+  .hello-llo { right: -1%; }
   .about-cutout { height: 100%; width: auto; max-width: none; }
   .about-copy { max-width: 290px; font-size: 17px; top: 43%; }
   .about-copy-left { left: 4vw; }
