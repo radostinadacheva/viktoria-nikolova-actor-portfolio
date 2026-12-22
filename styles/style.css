@@ -245,12 +245,12 @@ h1 {
 .about-title {
   position: absolute; z-index: 1; inset: 5.2% 0 auto; width: 100%; height: auto; margin: 0;
   color: #fff; font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(110px,16.4vw,270px); font-style: italic; font-weight: 500;
+  font-size: clamp(110px,18vw,310px); font-style: italic; font-weight: 500;
   letter-spacing: -.065em; line-height: .9; white-space: nowrap; pointer-events: none;
 }
 .about-title span { position: absolute; top: 0; display: block; }
-.hello-he { left: 10.5%; }
-.hello-llo { right: -2%; }
+.hello-he { left: 9%; }
+.hello-llo { left: 60%; right: auto; }
 .about-cutout {
   position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%);
   height: 100%; width: auto; max-width: none; object-fit: contain; object-position: center bottom;
@@ -278,9 +278,9 @@ h1 {
 .about-read-more:hover { color: var(--wine); background: rgba(235,229,219,.4); transform: translateY(-2px); }
 @media (max-width: 900px) {
   .about-preview { height: 760px; min-height: 760px; max-height: none; }
-  .about-title { top: 8%; font-size: clamp(100px,18vw,180px); }
+  .about-title { top: 8%; font-size: clamp(100px,18vw,190px); }
   .hello-he { left: 6%; }
-  .hello-llo { right: -1%; }
+  .hello-llo { left: 56%; right: auto; }
   .about-cutout { height: 100%; width: auto; max-width: none; }
   .about-copy { max-width: 290px; font-size: 17px; top: 43%; }
   .about-copy-left { left: 4vw; }
@@ -297,7 +297,7 @@ h1 {
   .about-shade { background: rgba(13,20,23,.58); }
   .about-title { top: 30px; font-size: clamp(76px,19vw,120px); }
   .hello-he { left: 5%; }
-  .hello-llo { right: 5%; }
+  .hello-llo { left: 53%; right: auto; }
   .about-cutout { height: 62%; width: auto; max-width: 120%; bottom: 0; object-position: center bottom; }
   .about-copy { position: relative; top: auto; left: auto; right: auto; max-width: 100%; margin: 0; font-size: 16px; line-height: 1.42; }
   .about-copy-left { align-self: flex-start; margin-top: 160px; max-width: 44%; }
