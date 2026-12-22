@@ -249,7 +249,7 @@ h1 {
   letter-spacing: -.065em; line-height: .9; white-space: nowrap; pointer-events: none;
 }
 .about-title span { position: absolute; top: 0; display: block; }
-.hello-he { left: 9%; }
+.hello-he { left: 220px; }
 .hello-llo { left: 60%; right: auto; }
 .about-cutout {
   position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%);
