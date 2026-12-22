@@ -3,13 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <title>Viktoria Nikolova</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { width: 100%; min-height: 100%; margin: 0; background: #fff; }
-    body { min-height: 100vh; }
-  </style>
+  <meta name="theme-color" content="#ebe8df">
+  <meta name="description" content="Official acting portfolio of Viktoria Nikolova.">
+  <title>Viktoria Nikolova | Actress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
 </head>
-<body></body>
+<body>
+  <main class="page" id="home">
+    <header class="header">
+      <a class="wordmark" href="#home" aria-label="Viktoria Nikolova home">Viktoria Nikolova</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="showreel.html">Showreel</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cv-button" href="assets/Viktoria-Nikolova-CV.pdf" target="_blank" rel="noopener">CV</a>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Actress <span aria-hidden="true">·</span> Kardzali, Bulgaria</p>
+        <h1 id="hero-title">Viktoria<br>Nikolova</h1>
+        <p class="intro">Actress with a passion for storytelling, character development and authentic performance.</p>
+        <div class="actions">
+          <a class="button button-primary" href="showreel.html">Watch Showreel <span aria-hidden="true">▶</span></a>
+          <a class="button button-secondary" href="gallery.html">View Gallery</a>
+        </div>
+      </div>
+      <div class="hero-portrait" aria-label="Portrait of Viktoria Nikolova">
+        <img id="viktoria-portrait" alt="Viktoria Nikolova, actress" fetchpriority="high">
+      </div>
+    </section>
+  </main>
+  <script>
+    fetch('assets/images/viktoria-portrait.webp.b64')
+      .then(response => {
+        if (!response.ok) throw new Error('Portrait asset could not be loaded');
+        return response.text();
+      })
+      .then(encoded => {
+        const binary = atob(encoded.trim());
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        const image = new Blob([bytes], { type: 'image/webp' });
+        document.getElementById('viktoria-portrait').src = URL.createObjectURL(image);
+      })
+      .catch(error => console.error(error));
+  </script>
+</body>
 </html>
