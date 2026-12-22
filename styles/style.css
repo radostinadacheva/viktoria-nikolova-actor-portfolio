@@ -243,15 +243,17 @@ h1 {
 .about-background { z-index: -2; object-fit: cover; object-position: center 42%; }
 .about-shade { z-index: -1; background: linear-gradient(90deg, rgba(14,23,27,.58), rgba(20,20,20,.35) 48%, rgba(14,20,22,.58)); }
 .about-title {
-  position: absolute; z-index: 1; top: 5.2%; left: 50%; width: 100%; margin: 0;
-  transform: translateX(-50%); color: #fff; text-align: center;
-  font-family: "Playfair Display", Georgia, serif; font-size: clamp(110px,16.4vw,270px);
-  font-style: italic; font-weight: 500; letter-spacing: -.065em; line-height: .9;
-  white-space: nowrap; pointer-events: none;
+  position: absolute; z-index: 1; inset: 5.2% 0 auto; width: 100%; height: auto; margin: 0;
+  color: #fff; font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(110px,16.4vw,270px); font-style: italic; font-weight: 500;
+  letter-spacing: -.065em; line-height: .9; white-space: nowrap; pointer-events: none;
 }
+.about-title span { position: absolute; top: 0; display: block; }
+.hello-he { left: 13.5%; }
+.hello-llo { right: 9.5%; }
 .about-cutout {
   position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%);
-  height: 100%; width: min(66%,900px); object-fit: contain; object-position: center bottom;
+  height: 128%; width: auto; max-width: none; object-fit: contain; object-position: center bottom;
   pointer-events: none;
 }
 .about-copy {
@@ -275,6 +277,9 @@ h1 {
 @media (max-width: 900px) {
   .about-preview { height: 760px; min-height: 760px; max-height: none; }
   .about-title { top: 8%; font-size: clamp(100px,18vw,180px); }
+  .hello-he { left: 8%; }
+  .hello-llo { right: 5%; }
+  .about-cutout { height: 118%; }
   .about-cutout { width: 82%; height: 82%; }
   .about-copy { max-width: 290px; font-size: 17px; }
   .about-copy-left { margin-left: 4vw; }
@@ -289,6 +294,9 @@ h1 {
   .about-background { object-position: 52% center; }
   .about-shade { background: rgba(13,20,23,.58); }
   .about-title { top: 30px; font-size: clamp(76px,19vw,120px); }
+  .hello-he { left: 5%; }
+  .hello-llo { right: 5%; }
+  .about-cutout { height: 76%; width: auto; max-width: 120%; }
   .about-cutout { height: 62%; width: 100%; bottom: 0; object-position: center bottom; }
   .about-copy { max-width: 100%; margin: 0; font-size: 16px; line-height: 1.42; }
   .about-copy-left { align-self: flex-start; margin-top: 160px; max-width: 44%; }
