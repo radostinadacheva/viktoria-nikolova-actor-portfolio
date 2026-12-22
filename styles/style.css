@@ -147,7 +147,7 @@ h1 {
   background: transparent;
   border-color: #9b777b;
 }
-.button-secondary:hover { color: #fffaf3; background: var(--wine-soft); }
+.button-secondary:hover { color: var(--wine); background: #c2adb1; border-color: var(--wine-soft); }
 .hero-portrait {
   min-width: 0;
   height: calc(100svh - 92px);
