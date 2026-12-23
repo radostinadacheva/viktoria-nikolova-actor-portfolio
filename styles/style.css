@@ -268,7 +268,7 @@ h1 {
 .about-copy p { margin: 0; }
 .about-copy-left { left: 4.8vw; right: auto; }
 .about-copy-right {
-  left: 1110px; right: auto; width: 332px; max-width: 332px; display: block;
+  left: 1200px; right: auto; width: 332px; max-width: 332px; display: block;
 }
 .about-copy-right .about-read-more {
   position: absolute; top: calc(100% + 150px); right: 0;
