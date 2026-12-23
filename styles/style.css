@@ -309,3 +309,137 @@ h1 {
   .about-copy-right .about-read-more { position: static; margin-top: 30px; }
   .about-read-more { min-width: 132px; min-height: 42px; padding: 0 18px; font-size: 13px; }
 }
+
+
+/* Showreel filmstrip */
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+.showreel-section {
+  min-height: 802px;
+  padding: 54px 0 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(180deg, #682032 0%, #240f14 100%);
+}
+.filmstrip {
+  width: 100%;
+  height: 601px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 70px 3% 68px;
+  background: transparent;
+}
+.filmstrip-track {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.45%;
+  align-items: stretch;
+  position: relative;
+  z-index: 1;
+}
+.film-frame {
+  display: block;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  background: rgba(18, 12, 14, .28);
+  box-shadow: 0 0 0 1px rgba(235,229,219,.12);
+  text-decoration: none;
+}
+.film-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  transition: transform .45s ease, filter .35s ease;
+}
+.film-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0);
+  transition: background .3s ease;
+}
+.film-play {
+  position: absolute;
+  z-index: 2;
+  left: 50%; top: 50%;
+  width: 86px; height: 86px;
+  display: grid; place-items: center;
+  padding-left: 5px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 30px;
+  opacity: 0;
+  transform: translate(-50%, -44%) scale(.92);
+  transition: opacity .3s ease, transform .3s ease;
+}
+.film-frame:hover img, .film-frame:focus-visible img {
+  transform: scale(1.045);
+  filter: brightness(.58);
+}
+.film-frame:hover::after, .film-frame:focus-visible::after { background: rgba(0,0,0,.18); }
+.film-frame:hover .film-play, .film-frame:focus-visible .film-play {
+  opacity: 1; transform: translate(-50%, -50%) scale(1);
+}
+.film-frame.is-featured img { filter: brightness(.58); }
+.film-frame.is-featured .film-play { opacity: 1; transform: translate(-50%, -50%); }
+.film-perforations {
+  position: absolute;
+  left: 0; right: 0;
+  height: 62px;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(10,8,9,.94), rgba(31,24,24,.98) 50%, rgba(10,8,9,.94));
+  -webkit-mask-image: repeating-linear-gradient(90deg, transparent 0 42px, #000 42px 92px);
+  mask-image: repeating-linear-gradient(90deg, transparent 0 42px, #000 42px 92px);
+}
+.film-perforations-top { top: 0; }
+.film-perforations-bottom { bottom: 0; }
+.showreel-button {
+  min-width: 265px;
+  min-height: 63px;
+  padding: 0 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #682e44;
+  border-radius: 999px;
+  background: #682e44;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  letter-spacing: -.02em;
+  transition: transform .2s ease, background .2s ease;
+}
+.showreel-button:hover { background: #7a3a50; transform: translateY(-2px); }
+@media (max-width: 900px) {
+  .showreel-section { min-height: 650px; padding: 34px 0 38px; }
+  .filmstrip { height: 500px; padding: 62px 3% 62px; }
+  .filmstrip-track { gap: 1.8%; }
+  .film-play { width: 64px; height: 64px; font-size: 23px; }
+}
+@media (max-width: 620px) {
+  .showreel-section { min-height: 0; padding: 30px 0 38px; gap: 28px; }
+  .filmstrip { height: auto; padding: 54px 5% 54px; }
+  .filmstrip-track { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .film-frame { aspect-ratio: 3 / 4; height: auto; }
+  .film-perforations { height: 42px; -webkit-mask-image: repeating-linear-gradient(90deg, transparent 0 24px, #000 24px 56px); mask-image: repeating-linear-gradient(90deg, transparent 0 24px, #000 24px 56px); }
+  .film-play { width: 54px; height: 54px; font-size: 19px; }
+  .showreel-button { min-width: 220px; min-height: 54px; font-size: 16px; }
+}
