@@ -416,6 +416,7 @@ h1 {
   user-select: none;
 }
 .showreel-full-button {
+  margin-top: 64px;
   min-width: 265px;
   min-height: 63px;
   padding: 0 42px;
@@ -434,11 +435,13 @@ h1 {
 .showreel-full-button:hover { background: #7a3a50; transform: translateY(-2px); }
 @media (max-width: 900px) {
   .showreel-section { min-height: 0; padding: 42px 0 42px; gap: 34px; }
+  .showreel-full-button { margin-top: 34px; }
   .film-play-icon { width: 62px; height: 62px; }
   .film-play-icon::after { left: 24px; top: 16px; border-top-width: 14px; border-bottom-width: 14px; border-left-width: 21px; }
 }
 @media (max-width: 620px) {
   .showreel-section { padding: 34px 0 40px; gap: 26px; }
+  .showreel-full-button { margin-top: 26px; }
   .filmstrip { width: 150%; margin-left: -25%; }
   .filmstrip-frames { inset: 11.8% 0 14.3%; }
   .film-play-icon { width: 48px; height: 48px; }
